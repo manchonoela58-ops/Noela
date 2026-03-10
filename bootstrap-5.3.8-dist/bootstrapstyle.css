@@ -1,0 +1,12 @@
+.nav-bar{
+   background-color: purple;
+   font-family:sofia,sans-serif;
+}
+.border{
+    height: 200px;
+    width: 200px;
+    margin: 20px;
+    background-color: burlywood;
+    border-radius: 50px;
+
+}
